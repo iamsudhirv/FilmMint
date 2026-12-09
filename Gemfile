@@ -3,7 +3,7 @@ source "https://rubygems.org"
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
 gem "rails", "~> 8.0.5", ">= 8.0.5.1"
 # Use sqlite3 as the database for Active Record
-gem "pg", "~> 1.5"
+gem "pg", "~> 1.7"
 # Rails 8.0 is not compatible with json 3.x (quirks_mode removed)
 gem "json", "~> 2.19"
 # Use the Puma web server [https://github.com/puma/puma]
